@@ -1,0 +1,32 @@
+{
+  "project_name": "Python Package",
+  "project_slug": "python_package",
+  "structure": {
+    "type": "folder",
+    "name": "{{ project_slug }}",
+    "root": [
+      {
+        "type": "file",
+        "name": "README.md"
+      },
+      {
+        "type": "file",
+        "name": ".gitignore"
+      },
+      {
+        "type": "file",
+        "name": ".LICENSE"
+      },
+      {
+        "type": "folder",
+        "name": "src",
+        "root": [
+          {
+            "type": "file",
+            "name": "main.py"
+          }
+        ]
+      }
+    ]
+  }
+}
